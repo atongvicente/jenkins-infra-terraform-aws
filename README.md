@@ -75,7 +75,8 @@ terraform output
 terraform destroy -var="certificate_arn=your-acm-certificate-arn"
 
 🔐 Security Considerations
--- Replace AMI IDs with hardened, up-to-date ones.
--- Restrict security group rules to trusted IPs only.
--- Store secrets in AWS SSM Parameter Store or AWS Secrets Manager.
--- Ensure your ACM certificate is valid and auto-renewed.
+
+- Replace the default AMI IDs with regularly updated and hardened AMIs.
+- Restrict security groups to trusted IPs.
+- Use SSM Parameter Store for secrets (not hardcoded files).
+- Ensure ACM certificate is valid and auto-renewed.
